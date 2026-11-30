@@ -11,7 +11,7 @@ Key competencies:
 - **Architecture:** System Design (Microservices, Micro-Frontends, BFF), Domain-Centric (DDD, Clean, Hexagonal), Event-Driven & CQRS, Monorepo & Feature-Sliced Design (FSD), API Design & Contracts, SOLID / DRY / KISS / YAGNI, Technical Roadmap & ADR, Team Leadership.
 - **Frontend:** ECMAScript (ES6+), TypeScript, React & Next.js (SSR/SSG), Angular 18+ (Signals), Zustand & React Query, Module Federation, Tailwind CSS, Web Vitals & Performance, Jest / Vitest / Playwright.
 - **Mobile:** Flutter, Dart, iOS & Android, Riverpod, Local-First Architecture, Offline Sync (SQLite), Telegram Mini Apps (TMA SDK), App Store & Google Play Release.
-- **Backend:** Node.js, NestJS & Express.js, PostgreSQL, Supabase & Firebase, Prisma ORM, Redis, MongoDB, REST API & WebSockets, OAuth 2.0 / JWT / SSO, OpenSearch & Coveo AI.
+- **Backend:** Node.js, NestJS & Express.js, PostgreSQL & PostGIS, Supabase & Firebase, Prisma ORM, Redis, MongoDB, REST API & WebSockets, OAuth 2.0 / JWT / SSO, OpenSearch & Coveo AI.
 - **DevOps:** Docker, GitHub Actions, Codemagic, Jenkins, Google Cloud Platform (GCP), AWS, Oracle Cloud, Cloudflare, Firebase, Nginx, Terraform, SonarQube.
 
 Career history:
@@ -36,4 +36,5 @@ Career history:
 - [Beerhandshake on Google Play (Android)](https://play.google.com/store/apps/details?id=org.mcpcoop.beer.handshake): Android release of Beerhandshake on Google Play
 - [Znichka: Puzzle Game on App Store (iOS)](https://apps.apple.com/app/znichka-match-numbers-puzzle/id6793941409): Logic puzzle game combining falling-block and number-merging mechanics with chain reactions and cascading board clears
 - [Znichka: Puzzle Game on Google Play (Android)](https://play.google.com/store/apps/details?id=org.mcpcoop.znichka): Android release of Znichka: Puzzle Game on Google Play
+- [PiPot: City Quest Guide on App Store (iOS)](https://apps.apple.com/us/app/pipot-city-quest-guide/id6778160601): Gamified city quest app with compass navigation, offline-first routes, proximity notifications, dynamically updated city catalogs, and custom UI skins
 - [MCP COOP Engineering Studio](https://mcpcoop.org/en): Product engineering studio where Vitali leads architecture and AI-driven product delivery

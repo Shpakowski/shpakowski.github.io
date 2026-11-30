@@ -55,4 +55,16 @@ export const PROJECTS_CONFIG: ProjectConfig[] = [
     iosHref: 'https://apps.apple.com/app/znichka-match-numbers-puzzle/id6793941409',
     androidHref: 'https://play.google.com/store/apps/details?id=org.mcpcoop.znichka',
   },
+  {
+    id: 'pipot',
+    nameKey: 'projects.pipot.name',
+    descriptionKey: 'projects.pipot.description',
+    logo: '/logos/pipot_icon.jpg',
+    accent: {
+      bar: 'bg-red-500',
+      glow: 'rgba(239,68,68,0.12)',
+      border: 'hover:border-red-400/40',
+    },
+    iosHref: 'https://apps.apple.com/us/app/pipot-city-quest-guide/id6778160601',
+  },
 ];

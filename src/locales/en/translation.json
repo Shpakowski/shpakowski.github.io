@@ -59,6 +59,10 @@
     "znichka": {
       "name": "ZNICHKA:\nPUZZLE GAME",
       "description": "Logic puzzle game combining falling-block and number-merging mechanics: connecting identical numbers triggers chain reactions and cascading board clears."
+    },
+    "pipot": {
+      "name": "PIPOT:\nCITY QUEST GUIDE",
+      "description": "Gamified city quest app with compass navigation, offline-first routes, proximity notifications, dynamically updated city catalogs, and custom UI skins."
     }
   },
   "labels": {
@@ -83,7 +87,7 @@
         "**Authentication & Security:** Engineered authentication systems powered by Supabase and Firebase Auth (OAuth 2.0, SSO, JWT, RBAC) with native Apple/Google Sign-In and seamless Telegram login.",
         "**Multi-Cloud CI/CD & Releases:** Automated build and release pipelines via GitHub Actions, Codemagic, and Docker — covering cloud infrastructure deployment (GCP, Oracle Cloud, Cloudflare) and automated publishing to the App Store and Google Play."
       ],
-      "stack": "Agentic Factories, Harness & Context Engineering, Spec-Driven Development, MCP, System Design, DDD & Clean Architecture, TypeScript, Flutter, React & Next.js (SSR/SSG), Node.js, NestJS, PostgreSQL, Prisma, Redis, Supabase, Firebase, WebSockets, Telegram Mini Apps (TMA SDK), OAuth 2.0, Docker, GitHub Actions, Codemagic, GCP, Oracle Cloud, Cloudflare, ASO, SEO."
+      "stack": "Agentic Factories, Harness & Context Engineering, Spec-Driven Development, MCP, System Design, DDD & Clean Architecture, TypeScript, Flutter, React & Next.js (SSR/SSG), Node.js, NestJS, PostgreSQL (PostGIS), Prisma, Redis, Supabase, Firebase, WebSockets, Telegram Mini Apps (TMA SDK), OAuth 2.0, Docker, GitHub Actions, Codemagic, GCP, Oracle Cloud, Cloudflare, ASO, SEO."
     },
     {
       "id": "sabbatical",

@@ -121,7 +121,7 @@ export const SKILLS_CONFIG: SkillCategoryConfig[] = [
     items: [
       'Node.js',
       'NestJS & Express.js',
-      'PostgreSQL',
+      'PostgreSQL & PostGIS',
       'Supabase & Firebase',
       'Prisma ORM',
       'Redis',

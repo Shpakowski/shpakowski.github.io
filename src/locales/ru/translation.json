@@ -59,6 +59,10 @@
     "znichka": {
       "name": "ZNICHKA:\nPUZZLE GAME",
       "description": "Логическая мобильная головоломка на стыке механик падающих блоков и слияния чисел: соединение одинаковых значений запускает цепные реакции и каскадную очистку поля."
+    },
+    "pipot": {
+      "name": "PIPOT:\nCITY QUEST GUIDE",
+      "description": "Мобильное приложение для геймифицированных городских квестов с навигацией по компасу, офлайн-маршрутами, уведомлениями о приближении к точкам, динамическим каталогом городов и кастомными скинами."
     }
   },
   "labels": {
@@ -83,7 +87,7 @@
         "**Аутентификация и Безопасность:** Разрабатывал системы авторизации на базе Supabase и Firebase Auth (OAuth 2.0, SSO, JWT, RBAC) с нативным входом через Apple/Google и бесшовной авторизацией в Telegram.",
         "**Мультиоблачный CI/CD и Релизы:** Автоматизировал сборку и выкатку проектов через GitHub Actions, Codemagic и Docker — от деплоя облачной инфраструктуры (GCP, Oracle Cloud, Cloudflare) до автопубликации релизов в App Store и Google Play."
       ],
-      "stack": "Agentic Factories, Harness & Context Engineering, Spec-Driven Development, MCP, System Design, DDD & Clean Architecture, TypeScript, Flutter, React & Next.js (SSR/SSG), Node.js, NestJS, PostgreSQL, Prisma, Redis, Supabase, Firebase, WebSockets, Telegram Mini Apps (TMA SDK), OAuth 2.0, Docker, GitHub Actions, Codemagic, GCP, Oracle Cloud, Cloudflare, ASO, SEO."
+      "stack": "Agentic Factories, Harness & Context Engineering, Spec-Driven Development, MCP, System Design, DDD & Clean Architecture, TypeScript, Flutter, React & Next.js (SSR/SSG), Node.js, NestJS, PostgreSQL (PostGIS), Prisma, Redis, Supabase, Firebase, WebSockets, Telegram Mini Apps (TMA SDK), OAuth 2.0, Docker, GitHub Actions, Codemagic, GCP, Oracle Cloud, Cloudflare, ASO, SEO."
     },
     {
       "id": "sabbatical",
