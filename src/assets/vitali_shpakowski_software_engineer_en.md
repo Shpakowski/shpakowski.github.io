@@ -1,6 +1,6 @@
 # Vitali Shpakowski
 
-**Principal Software Engineer | Agentic AI Engineer**
+**AI-Native Engineer | Senior Full-Stack (TS/Node.js)**
 
 ---
 
@@ -41,6 +41,7 @@ I provide **technical leadership** and business-to-engineering alignment: managi
 
 ## My Projects
 
+- **[MCP COOP · AGENTIC FACTORY](https://mcpcoop.org/):** Native macOS (Swift 6.4) agentic engineering factory with multi-agent LLM/Local SLM orchestration, visual MCP harness, Context Graph, and OS-level sandboxes.
 - **[HOLDY](https://holdy-app.web.app/download):** Mobile service for turning promo codes, QR codes, and tickets into interactive digital gifts, featuring a themed postcard collection, scheduled delivery, and Apple Wallet & Google Wallet integration.
 - **BEERHANDSHAKE ([App Store](https://apps.apple.com/us/app/beerhandshake/id6772492609) · [Google Play](https://play.google.com/store/apps/details?id=org.mcpcoop.beer.handshake)):** Social mobile app for sports predictions and friendly wagers without real-money gambling, featuring private rooms, live match tracking, and an automated Splitwise-style debt balancing engine.
 - **ZNICHKA: PUZZLE GAME ([App Store](https://apps.apple.com/app/znichka-match-numbers-puzzle/id6793941409) · [Google Play](https://play.google.com/store/apps/details?id=org.mcpcoop.znichka)):** Logic puzzle game combining falling-block and number-merging mechanics: connecting identical numbers triggers chain reactions and cascading board clears.

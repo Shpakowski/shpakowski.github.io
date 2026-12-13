@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ChevronDown } from 'lucide-react';
+import { ChevronDown, ArrowUpRight } from 'lucide-react';
 import { useLayout } from '@/context';
 import type { ExperienceEntry } from '@/types';
 import { StackPills } from '@/components/ui';
@@ -100,11 +100,26 @@ export function ExperienceCard({ entry, index }: { entry: ExperienceEntry; index
               transition={{ duration: 0.25 }}
               className="overflow-hidden"
             >
-              {/* Role badge if present */}
-              {entry.role && (
-                <p className="text-xs text-muted mb-2">
-                  {t('labels.projectRole')}: {entry.role}
-                </p>
+              {/* Role badge & company URL if present */}
+              {(entry.role || entry.companyUrl) && (
+                <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-muted mb-2">
+                  {entry.role && (
+                    <span>
+                      {t('labels.projectRole')}: {entry.role}
+                    </span>
+                  )}
+                  {entry.companyUrl && (
+                    <a
+                      href={entry.companyUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 font-mono font-medium text-teal-700 dark:text-cyan-300 hover:underline"
+                    >
+                      {entry.companyUrl.replace(/^https?:\/\//, '').replace(/\/$/, '')}
+                      <ArrowUpRight className="h-3 w-3" />
+                    </a>
+                  )}
+                </div>
               )}
 
               {/* Description */}

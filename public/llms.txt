@@ -1,6 +1,6 @@
-# Vitali Shpakowski — Senior Full-Stack & Agentic AI Engineer
+# Vitali Shpakowski — AI-Native Engineer | Senior Full-Stack (TS/Node.js)
 
-> Personal portfolio and interactive CV of Vitali Shpakowski (Виталий Шпаковский) — Senior Full-Stack & Agentic AI Engineer and Tech Lead with 14+ years of commercial experience across BigTech, Enterprise (FinTech, E-Commerce, Corporate AI), and proprietary & commercial SaaS & Mobile products.
+> Personal portfolio and interactive CV of Vitali Shpakowski (Виталий Шпаковский) — AI-Native Engineer & Senior Full-Stack (TS/Node.js) and Tech Lead with 14+ years of commercial experience across BigTech, Enterprise (FinTech, E-Commerce, Corporate AI), and proprietary & commercial SaaS & Mobile products.
 
 Extensive experience delivering large-scale BigTech and Enterprise systems across FinTech, E-Commerce, and corporate AI, alongside launching independent tech products. Owns Full-Stack architecture and System Design aligned with business requirements (Monorepo, BFF, Micro-frontends, DDD, Hexagonal, Event-Driven), integrating web applications, cross-platform mobile (Flutter for iOS & Android), and backend services into a unified platform.
 
@@ -15,7 +15,7 @@ Key competencies:
 - **DevOps:** Docker, GitHub Actions, Codemagic, Jenkins, Google Cloud Platform (GCP), AWS, Oracle Cloud, Cloudflare, Firebase, Nginx, Terraform, SonarQube.
 
 Career history:
-- **MCP COOP** — Senior Full-Stack & Agentic AI Engineer (January 2026 — Present): Built proprietary products and NDA commercial projects across mobile apps (4 launched on App Store & Google Play), web services, Telegram Mini Apps, and bots; led the engineering team and accelerated feature delivery by 2–3x with project-specific AI Harness setups and Spec-Driven workflows.
+- **MCP COOP** — AI-Native & Senior Full-Stack Engineer (TS/Node.js) (January 2026 — Present): Architected and built the flagship native macOS MCP COOP · Agentic Factory (Swift 6.4) alongside proprietary products and NDA commercial projects across mobile apps (4 launched on App Store & Google Play), web services, Telegram Mini Apps, and bots; led the engineering team and accelerated feature delivery by 2–3x with project-specific AI Harness setups and Spec-Driven workflows.
 - **Career Break / Sabbatical** — Planned Sabbatical & Strategic Shift to AI (January 2025 — December 2025): Planned recharge after 11 years in Enterprise and rebuilding engineering workflows around AI agents and LLMs.
 - **EPAM Systems** — Senior Software Engineer (December 2013 — December 2024): Delivered enterprise platforms for SAP Coveo AI Search Platform, US Bank Loyalty Program, Carrefour, Refinitiv, and MoneySuperMarket.
 - **Startup Labs** — Middle Frontend Developer (April 2013 — December 2013).
@@ -31,10 +31,10 @@ Career history:
 
 ## Production Products
 
+- [MCP COOP · Agentic Factory](https://mcpcoop.org/): Native macOS (Swift 6.4) agentic engineering factory and multi-agent coding workbench with 5 workspaces, 12-contour Context Graph, Own API Keys LLM & Local SLM orchestration, OAuth 2.1 MCP harness, and OS-level sandboxes (Seatbelt, Linux Micro-VM, APFS Dry-Run)
 - [Holdy — Interactive Digital Gifts](https://holdy-app.web.app/download): Mobile service for turning promo codes, QR codes, and tickets into interactive digital gifts, featuring a themed postcard collection, scheduled delivery, and Apple Wallet & Google Wallet integration
 - [Beerhandshake on App Store (iOS)](https://apps.apple.com/us/app/beerhandshake/id6772492609): Social mobile app for sports predictions and friendly wagers with private rooms, live match tracking, and automated Splitwise-style debt balancing
 - [Beerhandshake on Google Play (Android)](https://play.google.com/store/apps/details?id=org.mcpcoop.beer.handshake): Android release of Beerhandshake on Google Play
 - [Znichka: Puzzle Game on App Store (iOS)](https://apps.apple.com/app/znichka-match-numbers-puzzle/id6793941409): Logic puzzle game combining falling-block and number-merging mechanics with chain reactions and cascading board clears
 - [Znichka: Puzzle Game on Google Play (Android)](https://play.google.com/store/apps/details?id=org.mcpcoop.znichka): Android release of Znichka: Puzzle Game on Google Play
 - [PiPot: City Quest Guide on App Store (iOS)](https://apps.apple.com/us/app/pipot-city-quest-guide/id6778160601): Gamified city quest app with compass navigation, offline-first routes, proximity notifications, dynamically updated city catalogs, and custom UI skins
-- [MCP COOP Engineering Studio](https://mcpcoop.org/en): Product engineering studio where Vitali leads architecture and AI-driven product delivery

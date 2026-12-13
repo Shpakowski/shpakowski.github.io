@@ -1,6 +1,6 @@
 export const profileConfig = {
   fullName: "Vitali Shpakowski",
-  headline: "Principal Software Engineer | Agentic AI Engineer",
+  headline: "AI-Native Engineer | Senior Full-Stack (TS/Node.js)",
   cvUrl: "/Vitali_Shpakowski_CV.pdf",
   contact: {
     phone: "+375298813712",

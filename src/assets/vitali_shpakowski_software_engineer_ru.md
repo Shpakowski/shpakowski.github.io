@@ -1,6 +1,6 @@
 # Виталий Шпаковский
 
-**Principal Software Engineer | Agentic AI Engineer**
+**AI-Native Engineer | Senior Full-Stack (TS/Node.js)**
 
 ---
 
@@ -41,6 +41,7 @@
 
 ## Мои проекты
 
+- **[MCP COOP · AGENTIC FACTORY](https://mcpcoop.org/):** Нативная macOS агентная фабрика (Swift 6.4) с мультиагентной оркестрацией LLM/Local SLM, визуальным MCP-харнессом, Context Graph и OS-песочницами.
 - **[HOLDY](https://holdy-app.web.app/download):** Мобильный сервис для превращения промокодов, QR-кодов и билетов в интерактивные цифровые подарки: коллекция тематических открыток, отложенная доставка и интеграция с Apple Wallet и Google Wallet.
 - **BEERHANDSHAKE ([App Store](https://apps.apple.com/us/app/beerhandshake/id6772492609) · [Google Play](https://play.google.com/store/apps/details?id=org.mcpcoop.beer.handshake)):** Социальное мобильное приложение для спортивных прогнозов и дружеских споров без игры на реальные деньги: приватные комнаты, отслеживание матчей в реальном времени и автоматическая балансировка взаимных долгов.
 - **ZNICHKA: PUZZLE GAME ([App Store](https://apps.apple.com/app/znichka-match-numbers-puzzle/id6793941409) · [Google Play](https://play.google.com/store/apps/details?id=org.mcpcoop.znichka)):** Логическая мобильная головоломка на стыке механик падающих блоков и слияния чисел: соединение одинаковых значений запускает цепные реакции и каскадную очистку поля.

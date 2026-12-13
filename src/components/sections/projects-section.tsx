@@ -2,6 +2,7 @@ import { useTranslation } from 'react-i18next';
 import { motion } from 'framer-motion';
 import { PROJECTS_CONFIG, type ProjectConfig } from '@/config';
 import { SectionHeader, StackPills } from '@/components/ui';
+import { FeaturedProjectCard } from './projects/featured-project-card';
 
 function resolveProjectHref(project: ProjectConfig): string | undefined {
   if (project.href) return project.href;
@@ -26,6 +27,10 @@ export function ProjectsSection() {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         {PROJECTS_CONFIG.map((project, i) => {
+          if (project.featured) {
+            return <FeaturedProjectCard key={project.id} project={project} index={i} />;
+          }
+
           const targetHref = resolveProjectHref(project);
 
           return (
@@ -69,7 +74,7 @@ export function ProjectsSection() {
               />
 
               {/* Content */}
-              <div className="flex flex-col items-center text-center px-6 pt-4 pb-6 gap-2">
+              <div className="flex-1 flex flex-col items-center text-center px-6 pt-4 pb-6 gap-2">
                 {/* Name — uppercase, bold, foreground */}
                 <h3 className="text-sm font-bold tracking-[0.12em] uppercase text-foreground whitespace-pre-line">
                   {t(project.nameKey)}
@@ -82,7 +87,7 @@ export function ProjectsSection() {
 
                 {/* Stack */}
                 {project.stack && project.stack.length > 0 && (
-                  <div className="w-full mt-2 text-left">
+                  <div className="w-full mt-auto pt-1 text-left">
                     <StackPills stack={project.stack} />
                   </div>
                 )}

@@ -1,7 +1,7 @@
 {
   "profile": {
     "fullName": "Vitali Shpakowski",
-    "headline": "Senior Full-Stack Engineer | Agentic AI Engineer",
+    "headline": "AI-Native Engineer | Senior Full-Stack (TS/Node.js)",
     "contact": {
       "phone": "+375298813712",
       "email": "v.shpakowski@gmail.com",
@@ -48,6 +48,12 @@
     "education": "Education"
   },
   "projects": {
+    "mcpCoopFactory": {
+      "name": "MCP COOP · Agentic Factory",
+      "tagline": "Full visibility. Direct agent control.",
+      "description": "Native macOS desktop workbench for orchestrating multi-agent workflows side-by-side with your IDE. Bring your own LLM API keys or local SLMs, manage rules, skills, and MCP servers visually, freeze code modules in the Context Graph, and verify diffs inside OS-level sandboxes.",
+      "previewAlt": "MCP COOP Agentic Factory application interface"
+    },
     "holdy": {
       "name": "HOLDY",
       "description": "Mobile service for turning promo codes, QR codes, and tickets into interactive digital gifts, featuring a themed postcard collection, scheduled delivery, and Apple Wallet & Google Wallet integration."
@@ -76,18 +82,20 @@
     {
       "id": "mcp-coop",
       "company": "MCP COOP",
-      "title": "Senior Full-Stack & Agentic AI Engineer",
+      "companyUrl": "https://mcpcoop.org/",
+      "title": "AI-Native & Senior Full-Stack Engineer (TS/Node.js)",
       "dates": "January 2026 — Present",
       "role": "Tech Lead & Full-Stack Developer",
-      "description": "Build proprietary products and NDA commercial projects across mobile apps, web services, Telegram Mini Apps, and bots. Lead the engineering team, write code on critical paths, and structure development workflows around AI agents.",
+      "description": "Building the flagship native macOS MCP COOP · Agentic Factory (Swift 6.4) alongside proprietary products and NDA commercial projects across mobile apps, web services, Telegram Mini Apps, and bots. Lead the engineering team and write code on critical paths.",
       "achievements": [
+        "**MCP COOP · Agentic Factory (macOS / Swift 6.4):** Architected and built a Source-Available native macOS agentic workbench (17 library targets + EvalCLI) featuring 5 workspaces, a 12-contour Context Graph with Swift AST retrieval, OAuth 2.1 MCP harness, OS-level sandboxes (Seatbelt, Linux Micro-VM, APFS Shadow Dry-Run & Race 2x), Zero-Secret Keychain gateway, and local Golden Evals.",
         "**Agentic AI:** Configured project-specific AI Harness setups (rules, skills, hooks, MCP) and subagent pipelines. Transitioned the team to a Spec-Driven workflow from design to automated tests and review, speeding up feature delivery by 2–3x.",
         "**Mobile Development:** Architected from scratch and launched 4 apps on the App Store and Google Play — component development following SRP/SOLID principles, native and intuitive UX, custom animations, offline mode and background sync, payment gateways, and in-app purchases.",
         "**Web Development:** Designed and engineered frontend and backend systems with a focus on performance and code quality — communication via REST or real-time streaming, LLM integration into business workflows, billing, and payment processing.",
         "**Authentication & Security:** Engineered authentication systems powered by Supabase and Firebase Auth (OAuth 2.0, SSO, JWT, RBAC) with native Apple/Google Sign-In and seamless Telegram login.",
         "**Multi-Cloud CI/CD & Releases:** Automated build and release pipelines via GitHub Actions, Codemagic, and Docker — covering cloud infrastructure deployment (GCP, Oracle Cloud, Cloudflare) and automated publishing to the App Store and Google Play."
       ],
-      "stack": "Agentic Factories, Harness & Context Engineering, Spec-Driven Development, MCP, System Design, DDD & Clean Architecture, TypeScript, Flutter, React & Next.js (SSR/SSG), Node.js, NestJS, PostgreSQL (PostGIS), Prisma, Redis, Supabase, Firebase, WebSockets, Telegram Mini Apps (TMA SDK), OAuth 2.0, Docker, GitHub Actions, Codemagic, GCP, Oracle Cloud, Cloudflare, ASO, SEO."
+      "stack": "Agentic Factories, Harness & Context Engineering, Spec-Driven Development, MCP, Swift 6.4, macOS Native, Linux Micro-VM, APFS, Local SLMs, System Design, DDD & Clean Architecture, TypeScript, Flutter, React & Next.js (SSR/SSG), Node.js, NestJS, PostgreSQL (PostGIS), Prisma, Redis, Supabase, Firebase, WebSockets, Telegram Mini Apps (TMA SDK), OAuth 2.0, Docker, GitHub Actions, Codemagic, GCP, Oracle Cloud, Cloudflare, ASO, SEO."
     },
     {
       "id": "sabbatical",

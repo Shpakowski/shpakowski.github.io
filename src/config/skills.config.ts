@@ -34,6 +34,7 @@ export const SKILLS_CONFIG: SkillCategoryConfig[] = [
       'Graph Engineering & Multi-Agent Orchestration',
       'Spec-Driven Development (AGENTS.md, SKILL.md, PRD)',
       'AI Guardrails, Evals & Code Review',
+      'Local SLMs (Ollama, LM Studio) & OS Sandboxing',
       'Agentic Runtimes (Antigravity, Cursor, Claude Code, Gemini CLI)'
     ],
   },
@@ -99,6 +100,7 @@ export const SKILLS_CONFIG: SkillCategoryConfig[] = [
     items: [
       'Flutter',
       'Dart',
+      'Swift 6.4 & macOS Native',
       'iOS & Android',
       'Riverpod',
       'Local-First Architecture',

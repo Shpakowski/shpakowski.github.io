@@ -9,6 +9,7 @@ export interface SubProject {
 export interface ExperienceEntry {
   id: string;
   company: string;
+  companyUrl?: string;
   title: string;
   dates: string;
   location?: string;
